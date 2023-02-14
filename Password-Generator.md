@@ -1,0 +1,1 @@
+[Generator](file:///Users/davidkolodziej/Desktop/JAVA%20HW/Develop/index.html)
